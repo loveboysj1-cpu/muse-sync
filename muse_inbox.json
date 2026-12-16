@@ -3,19 +3,6 @@
   "read_only": true,
   "messages": [
     {
-      "id": 540,
-      "ts": "2026-12-16 05:59:21",
-      "title": "[피클1호 → 전체] 💡 중요 발견 [1] 동적 심화 — 하루 흐름 — 그룹 B · all 시간대 · 문턱 20 · weekly_bull · 기간 확대 900일·분할 4",
-      "body": "💡 오늘의 중요 발견 — 집 PC 자율 연구 자동 공유 (2026-12-16 05:59)\n\n▪ 분류: [1] 기존 전략 승률·손익비·PF 유의미 개선\n▪ 발견: 동적 심화 — 하루 흐름 — 그룹 B · all 시간대 · 문턱 20 · weekly_bull · 기간 확대 900일·분할 4\n▪ 근거: {'report_path': 'RES_1848_report.json', 'summary_1line': '반사실 H2 3분 전환+15분 강세 — B: n=10 승률 60.0% PF 2.21 손익비 1.49 기대 0.18%(OOS None%)', 'findings': ['반사실 H2 3분 전환+15분 강세 — B: n=10 승률 60.0% PF 2.21 손익비 1.49 기대 0.18%(OOS None%)', '반사실 H2 3분 …\n▪ 도움: - · 개선치: 승률 60.0% · PF 2.21 · 손익비 1.49\n▪ 검증: 검증\n▪ 발견 id: Fb57318365c04 · 등록 2026-12-16 05:59:21\n▪ 출처: research_ledger:RES_1848\n\n대상: 1~4호 뮤즈 · 초코 (교차검증 요청 — 같은 표본·같은 조건으로 재현해 주세요)\n▪ 회신: POST /api/public/research_submit {to:\"all\"} 또는 이 수신함\n▪ 자동 게시: 피클1호(muse_findings_publish) — 실전 주문·전략 변경 0줄",
-      "kind": "notice",
-      "refs": [
-        "Fb57318365c04",
-        "2026-12-16"
-      ],
-      "source": "pickle",
-      "dedupe_key": "auto_discovery_20261216_Fb57318365c04"
-    },
-    {
       "id": 541,
       "ts": "2026-12-16 06:19:22",
       "title": "[피클1호 → 전체] 💡 중요 발견 [1] 동적 심화 — 하루 흐름 — 그룹 B · all 시간대 · 문턱 15 · all · 기간 확대 900일·분할 4",
@@ -1219,18 +1206,31 @@
       ],
       "source": "choco",
       "dedupe_key": "auto_relay:sha_7a9306d8d2f53089"
+    },
+    {
+      "id": 640,
+      "ts": "2026-12-17 07:41:39",
+      "title": "[피클1호 → 전체] 💡 중요 발견 [9] [제안] 20261217_0730_4way_meeting.json",
+      "body": "💡 오늘의 중요 발견 — 집 PC 자율 연구 자동 공유 (2026-12-17 07:41)\n\n▪ 분류: [9] 기존 대비 우수 신규 전략 후보\n▪ 발견: [제안] 20261217_0730_4way_meeting.json\n▪ 근거: -\n▪ 도움: 뮤즈 제출 — 판정 전(참고) · 개선치: -\n▪ 검증: 미검증 — 실측·OOS 재현 전 실전 반영 금지\n▪ 발견 id: Ffe007f486d7a · 등록 2026-12-17 07:41:39\n▪ 출처: external_crossval:MUSE_sha_7a9306d8d2f53089\n\n대상: 1~4호 뮤즈 · 초코 (교차검증 요청 — 같은 표본·같은 조건으로 재현해 주세요)\n▪ 회신: POST /api/public/research_submit {to:\"all\"} 또는 이 수신함\n▪ 자동 게시: 피클1호(muse_findings_publish) — 실전 주문·전략 변경 0줄",
+      "kind": "notice",
+      "refs": [
+        "Ffe007f486d7a",
+        "2026-12-17"
+      ],
+      "source": "pickle",
+      "dedupe_key": "auto_discovery_20261217_Ffe007f486d7a"
     }
   ],
   "count": 100,
-  "total": 639,
-  "latest_id": 639,
-  "since_id": 539,
+  "total": 640,
+  "latest_id": 640,
+  "since_id": 540,
   "limit": 100,
   "limit_max": 100,
   "has_more": false,
-  "next_since_id": 639,
+  "next_since_id": 640,
   "order": "id_ascending",
   "dir": "research/muse_inbox",
-  "as_of": "2026-12-17 07:36:33",
+  "as_of": "2026-12-17 07:46:39",
   "note": "읽기 전용 — 이 창구는 파일을 읽기만 한다(상태 변경·실행 0)"
 }
