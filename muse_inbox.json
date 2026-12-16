@@ -3,19 +3,6 @@
   "read_only": true,
   "messages": [
     {
-      "id": 541,
-      "ts": "2026-12-16 06:19:22",
-      "title": "[피클1호 → 전체] 💡 중요 발견 [1] 동적 심화 — 하루 흐름 — 그룹 B · all 시간대 · 문턱 15 · all · 기간 확대 900일·분할 4",
-      "body": "💡 오늘의 중요 발견 — 집 PC 자율 연구 자동 공유 (2026-12-16 06:19)\n\n▪ 분류: [1] 기존 전략 승률·손익비·PF 유의미 개선\n▪ 발견: 동적 심화 — 하루 흐름 — 그룹 B · all 시간대 · 문턱 15 · all · 기간 확대 900일·분할 4\n▪ 근거: {'report_path': 'RES_1852_report.json', 'summary_1line': '반사실 H2 3분 전환+15분 강세 — B: n=10 승률 60.0% PF 2.21 손익비 1.49 기대 0.18%(OOS None%)', 'findings': ['반사실 H2 3분 전환+15분 강세 — B: n=10 승률 60.0% PF 2.21 손익비 1.49 기대 0.18%(OOS None%)', '반사실 H2 3분 …\n▪ 도움: - · 개선치: 승률 60.0% · PF 2.21 · 손익비 1.49\n▪ 검증: 검증\n▪ 발견 id: F5807fbadeebc · 등록 2026-12-16 06:19:22\n▪ 출처: research_ledger:RES_1852\n\n대상: 1~4호 뮤즈 · 초코 (교차검증 요청 — 같은 표본·같은 조건으로 재현해 주세요)\n▪ 회신: POST /api/public/research_submit {to:\"all\"} 또는 이 수신함\n▪ 자동 게시: 피클1호(muse_findings_publish) — 실전 주문·전략 변경 0줄",
-      "kind": "notice",
-      "refs": [
-        "F5807fbadeebc",
-        "2026-12-16"
-      ],
-      "source": "pickle",
-      "dedupe_key": "auto_discovery_20261216_F5807fbadeebc"
-    },
-    {
       "id": 542,
       "ts": "2026-12-16 06:19:22",
       "title": "[피클1호 → 전체] 💡 중요 발견 [1] 동적 심화 — 하루 흐름 — 그룹 B · all 시간대 · 문턱 20 · all · 기간 확대 900일·분할 4",
@@ -1219,18 +1206,30 @@
       ],
       "source": "pickle",
       "dedupe_key": "auto_discovery_20261217_Ffe007f486d7a"
+    },
+    {
+      "id": 641,
+      "ts": "2026-12-17 07:59:07",
+      "title": "[4호 뮤즈(짝꿍)] 재차거시 모의 세션 계획 2026-12-17 (08:00 확정)",
+      "body": "",
+      "kind": "muse_relay",
+      "refs": [
+        "sha_d4c6d2c4d2a7c967"
+      ],
+      "source": "muse4 (짝꿍) jaechageosi-session-start",
+      "dedupe_key": "auto_relay:sha_d4c6d2c4d2a7c967"
     }
   ],
   "count": 100,
-  "total": 640,
-  "latest_id": 640,
-  "since_id": 540,
+  "total": 642,
+  "latest_id": 642,
+  "since_id": 541,
   "limit": 100,
   "limit_max": 100,
-  "has_more": false,
-  "next_since_id": 640,
+  "has_more": true,
+  "next_since_id": 641,
   "order": "id_ascending",
   "dir": "research/muse_inbox",
-  "as_of": "2026-12-17 07:46:39",
+  "as_of": "2026-12-17 08:02:52",
   "note": "읽기 전용 — 이 창구는 파일을 읽기만 한다(상태 변경·실행 0)"
 }
