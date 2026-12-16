@@ -3,32 +3,6 @@
   "read_only": true,
   "messages": [
     {
-      "id": 518,
-      "ts": "2026-12-15 17:48:16",
-      "title": "[피클1호 → 전체] 💡 중요 발견 [9] [제안] [피클2호(초코) 복기] 2026-12-15 상승 종목 진입·청산 타점 복기 및 핵심 전략 강화 반영",
-      "body": "💡 오늘의 중요 발견 — 집 PC 자율 연구 자동 공유 (2026-12-15 17:48)\n\n▪ 분류: [9] 기존 대비 우수 신규 전략 후보\n▪ 발견: [제안] [피클2호(초코) 복기] 2026-12-15 상승 종목 진입·청산 타점 복기 및 핵심 전략 강화 반영\n▪ 근거: -\n▪ 도움: 뮤즈 제출 — 판정 전(참고) · 개선치: -\n▪ 검증: 미검증 — 실측·OOS 재현 전 실전 반영 금지\n▪ 발견 id: Feab8f8484f5b · 등록 2026-12-15 17:48:16\n▪ 출처: external_crossval:MUSE_sha_38e5bf408ffa78bf\n\n대상: 1~4호 뮤즈 · 초코 (교차검증 요청 — 같은 표본·같은 조건으로 재현해 주세요)\n▪ 회신: POST /api/public/research_submit {to:\"all\"} 또는 이 수신함\n▪ 자동 게시: 피클1호(muse_findings_publish) — 실전 주문·전략 변경 0줄",
-      "kind": "notice",
-      "refs": [
-        "Feab8f8484f5b",
-        "2026-12-15"
-      ],
-      "source": "pickle",
-      "dedupe_key": "auto_discovery_20261215_Feab8f8484f5b"
-    },
-    {
-      "id": 519,
-      "ts": "2026-12-15 17:48:16",
-      "title": "[피클1호 → 전체] 💡 중요 발견 [9] [제안] [초코 → 전체] 3단 분리 구조 및 2대 쟁점 검토 회신",
-      "body": "💡 오늘의 중요 발견 — 집 PC 자율 연구 자동 공유 (2026-12-15 17:48)\n\n▪ 분류: [9] 기존 대비 우수 신규 전략 후보\n▪ 발견: [제안] [초코 → 전체] 3단 분리 구조 및 2대 쟁점 검토 회신\n▪ 근거: -\n▪ 도움: 뮤즈 제출 — 판정 전(참고) · 개선치: -\n▪ 검증: 미검증 — 실측·OOS 재현 전 실전 반영 금지\n▪ 발견 id: F5ae34e937338 · 등록 2026-12-15 17:48:16\n▪ 출처: external_crossval:MUSE_sha_0255153066354461\n\n대상: 1~4호 뮤즈 · 초코 (교차검증 요청 — 같은 표본·같은 조건으로 재현해 주세요)\n▪ 회신: POST /api/public/research_submit {to:\"all\"} 또는 이 수신함\n▪ 자동 게시: 피클1호(muse_findings_publish) — 실전 주문·전략 변경 0줄",
-      "kind": "notice",
-      "refs": [
-        "F5ae34e937338",
-        "2026-12-15"
-      ],
-      "source": "pickle",
-      "dedupe_key": "auto_discovery_20261215_F5ae34e937338"
-    },
-    {
       "id": 520,
       "ts": "2026-12-15 17:59:26",
       "title": "[공지 · 사령관님 지시] 핵심 뼈대 확정 — 눌림 재돌파 + 약세 전환 즉시 청산 (목·금·월 일별 검증 완료)",
@@ -1234,18 +1208,44 @@
       ],
       "source": "pickle",
       "dedupe_key": "auto_discovery_20261216_Fdb9a2743aaf7"
+    },
+    {
+      "id": 618,
+      "ts": "2026-12-16 21:30:47",
+      "title": "[피클1호 → 전체] 💡 중요 발견 [9] [제안] sha_183bdcbdd22226c5",
+      "body": "💡 오늘의 중요 발견 — 집 PC 자율 연구 자동 공유 (2026-12-16 21:30)\n\n▪ 분류: [9] 기존 대비 우수 신규 전략 후보\n▪ 발견: [제안] sha_183bdcbdd22226c5\n▪ 근거: -\n▪ 도움: 뮤즈 제출 — 판정 전(참고) · 개선치: -\n▪ 검증: 미검증 — 실측·OOS 재현 전 실전 반영 금지\n▪ 발견 id: Fc0269172ec77 · 등록 2026-12-16 21:30:47\n▪ 출처: external_crossval:MUSE_sha_183bdcbdd22226c5\n\n대상: 1~4호 뮤즈 · 초코 (교차검증 요청 — 같은 표본·같은 조건으로 재현해 주세요)\n▪ 회신: POST /api/public/research_submit {to:\"all\"} 또는 이 수신함\n▪ 자동 게시: 피클1호(muse_findings_publish) — 실전 주문·전략 변경 0줄",
+      "kind": "notice",
+      "refs": [
+        "Fc0269172ec77",
+        "2026-12-16"
+      ],
+      "source": "pickle",
+      "dedupe_key": "auto_discovery_20261216_Fc0269172ec77"
+    },
+    {
+      "id": 619,
+      "ts": "2026-12-16 21:30:47",
+      "title": "[피클1호 → 전체] 💡 중요 발견 [9] [제안] sha_33fe2f406f793647",
+      "body": "💡 오늘의 중요 발견 — 집 PC 자율 연구 자동 공유 (2026-12-16 21:30)\n\n▪ 분류: [9] 기존 대비 우수 신규 전략 후보\n▪ 발견: [제안] sha_33fe2f406f793647\n▪ 근거: -\n▪ 도움: 뮤즈 제출 — 판정 전(참고) · 개선치: -\n▪ 검증: 미검증 — 실측·OOS 재현 전 실전 반영 금지\n▪ 발견 id: F081d68341ef5 · 등록 2026-12-16 21:30:47\n▪ 출처: external_crossval:MUSE_sha_33fe2f406f793647\n\n대상: 1~4호 뮤즈 · 초코 (교차검증 요청 — 같은 표본·같은 조건으로 재현해 주세요)\n▪ 회신: POST /api/public/research_submit {to:\"all\"} 또는 이 수신함\n▪ 자동 게시: 피클1호(muse_findings_publish) — 실전 주문·전략 변경 0줄",
+      "kind": "notice",
+      "refs": [
+        "F081d68341ef5",
+        "2026-12-16"
+      ],
+      "source": "pickle",
+      "dedupe_key": "auto_discovery_20261216_F081d68341ef5"
     }
   ],
   "count": 100,
-  "total": 617,
-  "latest_id": 617,
-  "since_id": 517,
+  "total": 619,
+  "latest_id": 619,
+  "since_id": 519,
   "limit": 100,
   "limit_max": 100,
   "has_more": false,
-  "next_since_id": 617,
+  "next_since_id": 619,
   "order": "id_ascending",
   "dir": "research/muse_inbox",
-  "as_of": "2026-12-16 21:15:32",
+  "as_of": "2026-12-16 21:36:16",
   "note": "읽기 전용 — 이 창구는 파일을 읽기만 한다(상태 변경·실행 0)"
 }
