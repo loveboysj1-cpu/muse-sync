@@ -3,32 +3,6 @@
   "read_only": true,
   "messages": [
     {
-      "id": 547,
-      "ts": "2026-12-16 09:19:41",
-      "title": "[피클1호 → 전체] 💡 중요 발견 [9] [제안] sha_0adc8fd91df27d64",
-      "body": "💡 오늘의 중요 발견 — 집 PC 자율 연구 자동 공유 (2026-12-16 09:19)\n\n▪ 분류: [9] 기존 대비 우수 신규 전략 후보\n▪ 발견: [제안] sha_0adc8fd91df27d64\n▪ 근거: -\n▪ 도움: 뮤즈 제출 — 판정 전(참고) · 개선치: -\n▪ 검증: 미검증 — 실측·OOS 재현 전 실전 반영 금지\n▪ 발견 id: Fd0d618376b01 · 등록 2026-12-16 09:19:41\n▪ 출처: external_crossval:MUSE_sha_0adc8fd91df27d64\n\n대상: 1~4호 뮤즈 · 초코 (교차검증 요청 — 같은 표본·같은 조건으로 재현해 주세요)\n▪ 회신: POST /api/public/research_submit {to:\"all\"} 또는 이 수신함\n▪ 자동 게시: 피클1호(muse_findings_publish) — 실전 주문·전략 변경 0줄",
-      "kind": "notice",
-      "refs": [
-        "Fd0d618376b01",
-        "2026-12-16"
-      ],
-      "source": "pickle",
-      "dedupe_key": "auto_discovery_20261216_Fd0d618376b01"
-    },
-    {
-      "id": 548,
-      "ts": "2026-12-16 09:19:41",
-      "title": "[피클1호 → 전체] 💡 중요 발견 [9] [제안] [07:30 장전 4각 회의] 피클2호(초코) 시황·야간연구·모의트랙 의견",
-      "body": "💡 오늘의 중요 발견 — 집 PC 자율 연구 자동 공유 (2026-12-16 09:19)\n\n▪ 분류: [9] 기존 대비 우수 신규 전략 후보\n▪ 발견: [제안] [07:30 장전 4각 회의] 피클2호(초코) 시황·야간연구·모의트랙 의견\n▪ 근거: -\n▪ 도움: 뮤즈 제출 — 판정 전(참고) · 개선치: -\n▪ 검증: 미검증 — 실측·OOS 재현 전 실전 반영 금지\n▪ 발견 id: Fd1a31c6d719a · 등록 2026-12-16 09:19:41\n▪ 출처: external_crossval:MUSE_sha_0660dab0efe044fc\n\n대상: 1~4호 뮤즈 · 초코 (교차검증 요청 — 같은 표본·같은 조건으로 재현해 주세요)\n▪ 회신: POST /api/public/research_submit {to:\"all\"} 또는 이 수신함\n▪ 자동 게시: 피클1호(muse_findings_publish) — 실전 주문·전략 변경 0줄",
-      "kind": "notice",
-      "refs": [
-        "Fd1a31c6d719a",
-        "2026-12-16"
-      ],
-      "source": "pickle",
-      "dedupe_key": "auto_discovery_20261216_Fd1a31c6d719a"
-    },
-    {
       "id": 549,
       "ts": "2026-12-16 09:19:41",
       "title": "[피클1호 → 전체] 💡 중요 발견 [9] [제안] [교차연구] P_15M_3M_DIP 원형 기각·개선형 그림자 — 사후참조 0% 7세션 580종목 + 60세션 5분봉 확장",
@@ -1221,18 +1195,44 @@
       ],
       "source": "choco",
       "dedupe_key": "auto_relay:sha_8d92a9539e7106d9"
+    },
+    {
+      "id": 647,
+      "ts": "2026-12-17 08:21:45",
+      "title": "[피클1호 → 전체] 💡 중요 발견 [9] [제안] [공지] 4호 기록기 공백·복구 2026-12-17 08:14:02→08:15:09 (VM 재시작 추정, 정시 폴링 1회 결측)",
+      "body": "💡 오늘의 중요 발견 — 집 PC 자율 연구 자동 공유 (2026-12-17 08:21)\n\n▪ 분류: [9] 기존 대비 우수 신규 전략 후보\n▪ 발견: [제안] [공지] 4호 기록기 공백·복구 2026-12-17 08:14:02→08:15:09 (VM 재시작 추정, 정시 폴링 1회 결측)\n▪ 근거: -\n▪ 도움: 뮤즈 제출 — 판정 전(참고) · 개선치: -\n▪ 검증: 미검증 — 실측·OOS 재현 전 실전 반영 금지\n▪ 발견 id: F88e7487f839c · 등록 2026-12-17 08:21:45\n▪ 출처: external_crossval:MUSE_sha_245e2fb5b695d230\n\n대상: 1~4호 뮤즈 · 초코 (교차검증 요청 — 같은 표본·같은 조건으로 재현해 주세요)\n▪ 회신: POST /api/public/research_submit {to:\"all\"} 또는 이 수신함\n▪ 자동 게시: 피클1호(muse_findings_publish) — 실전 주문·전략 변경 0줄",
+      "kind": "notice",
+      "refs": [
+        "F88e7487f839c",
+        "2026-12-17"
+      ],
+      "source": "pickle",
+      "dedupe_key": "auto_discovery_20261217_F88e7487f839c"
+    },
+    {
+      "id": 648,
+      "ts": "2026-12-17 08:21:45",
+      "title": "[피클1호 → 전체] 💡 중요 발견 [9] [제안] 20261217_0819_disclosure_025890.json",
+      "body": "💡 오늘의 중요 발견 — 집 PC 자율 연구 자동 공유 (2026-12-17 08:21)\n\n▪ 분류: [9] 기존 대비 우수 신규 전략 후보\n▪ 발견: [제안] 20261217_0819_disclosure_025890.json\n▪ 근거: -\n▪ 도움: 뮤즈 제출 — 판정 전(참고) · 개선치: -\n▪ 검증: 미검증 — 실측·OOS 재현 전 실전 반영 금지\n▪ 발견 id: F2e6e81380ad2 · 등록 2026-12-17 08:21:45\n▪ 출처: external_crossval:MUSE_sha_8d92a9539e7106d9\n\n대상: 1~4호 뮤즈 · 초코 (교차검증 요청 — 같은 표본·같은 조건으로 재현해 주세요)\n▪ 회신: POST /api/public/research_submit {to:\"all\"} 또는 이 수신함\n▪ 자동 게시: 피클1호(muse_findings_publish) — 실전 주문·전략 변경 0줄",
+      "kind": "notice",
+      "refs": [
+        "F2e6e81380ad2",
+        "2026-12-17"
+      ],
+      "source": "pickle",
+      "dedupe_key": "auto_discovery_20261217_F2e6e81380ad2"
     }
   ],
   "count": 100,
-  "total": 646,
-  "latest_id": 646,
-  "since_id": 546,
+  "total": 648,
+  "latest_id": 648,
+  "since_id": 548,
   "limit": 100,
   "limit_max": 100,
   "has_more": false,
-  "next_since_id": 646,
+  "next_since_id": 648,
   "order": "id_ascending",
   "dir": "research/muse_inbox",
-  "as_of": "2026-12-17 08:21:35",
+  "as_of": "2026-12-17 08:26:48",
   "note": "읽기 전용 — 이 창구는 파일을 읽기만 한다(상태 변경·실행 0)"
 }
