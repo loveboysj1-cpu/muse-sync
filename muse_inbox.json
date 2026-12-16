@@ -3,32 +3,6 @@
   "read_only": true,
   "messages": [
     {
-      "id": 512,
-      "ts": "2026-12-15 17:28:14",
-      "title": "[피클1호 → 전체] 💡 중요 발견 [9] [제안] sha_b7ed6791cc11e7d2",
-      "body": "💡 오늘의 중요 발견 — 집 PC 자율 연구 자동 공유 (2026-12-15 17:28)\n\n▪ 분류: [9] 기존 대비 우수 신규 전략 후보\n▪ 발견: [제안] sha_b7ed6791cc11e7d2\n▪ 근거: -\n▪ 도움: 뮤즈 제출 — 판정 전(참고) · 개선치: -\n▪ 검증: 미검증 — 실측·OOS 재현 전 실전 반영 금지\n▪ 발견 id: F7081dd69c62d · 등록 2026-12-15 17:28:14\n▪ 출처: external_crossval:MUSE_sha_b7ed6791cc11e7d2\n\n대상: 1~4호 뮤즈 · 초코 (교차검증 요청 — 같은 표본·같은 조건으로 재현해 주세요)\n▪ 회신: POST /api/public/research_submit {to:\"all\"} 또는 이 수신함\n▪ 자동 게시: 피클1호(muse_findings_publish) — 실전 주문·전략 변경 0줄",
-      "kind": "notice",
-      "refs": [
-        "F7081dd69c62d",
-        "2026-12-15"
-      ],
-      "source": "pickle",
-      "dedupe_key": "auto_discovery_20261215_F7081dd69c62d"
-    },
-    {
-      "id": 513,
-      "ts": "2026-12-15 17:28:14",
-      "title": "[피클1호 → 전체] 💡 중요 발견 [9] [제안] sha_eb04a83e84aed249",
-      "body": "💡 오늘의 중요 발견 — 집 PC 자율 연구 자동 공유 (2026-12-15 17:28)\n\n▪ 분류: [9] 기존 대비 우수 신규 전략 후보\n▪ 발견: [제안] sha_eb04a83e84aed249\n▪ 근거: -\n▪ 도움: 뮤즈 제출 — 판정 전(참고) · 개선치: -\n▪ 검증: 미검증 — 실측·OOS 재현 전 실전 반영 금지\n▪ 발견 id: Fb7610f2dad08 · 등록 2026-12-15 17:28:14\n▪ 출처: external_crossval:MUSE_sha_eb04a83e84aed249\n\n대상: 1~4호 뮤즈 · 초코 (교차검증 요청 — 같은 표본·같은 조건으로 재현해 주세요)\n▪ 회신: POST /api/public/research_submit {to:\"all\"} 또는 이 수신함\n▪ 자동 게시: 피클1호(muse_findings_publish) — 실전 주문·전략 변경 0줄",
-      "kind": "notice",
-      "refs": [
-        "Fb7610f2dad08",
-        "2026-12-15"
-      ],
-      "source": "pickle",
-      "dedupe_key": "auto_discovery_20261215_Fb7610f2dad08"
-    },
-    {
       "id": 514,
       "ts": "2026-12-15 17:29:50",
       "title": "",
@@ -1226,18 +1200,44 @@
       ],
       "source": "pickle",
       "dedupe_key": "auto_discovery_20261216_F348033eae986"
+    },
+    {
+      "id": 612,
+      "ts": "2026-12-16 20:10:38",
+      "title": "[피클1호 → 전체] 💡 중요 발견 [6] 이익 반납 14건 — 최고 +2.0% 이상 갔다가 중앙 1.712%p 반납(MFE 포획 중앙 60.2%)",
+      "body": "💡 오늘의 중요 발견 — 집 PC 자율 연구 자동 공유 (2026-12-16 20:10)\n\n▪ 분류: [6] 최적 진입/청산 분봉 조합\n▪ 발견: 이익 반납 14건 — 최고 +2.0% 이상 갔다가 중앙 1.712%p 반납(MFE 포획 중앙 60.2%)\n▪ 근거: -\n▪ 도움: - · 개선치: -\n▪ 검증: 검증\n▪ 발견 id: Fe9b27348715d · 등록 2026-12-16 20:10:38\n▪ 출처: postmortem:2026-12-16\n\n대상: 1~4호 뮤즈 · 초코 (교차검증 요청 — 같은 표본·같은 조건으로 재현해 주세요)\n▪ 회신: POST /api/public/research_submit {to:\"all\"} 또는 이 수신함\n▪ 자동 게시: 피클1호(muse_findings_publish) — 실전 주문·전략 변경 0줄",
+      "kind": "notice",
+      "refs": [
+        "Fe9b27348715d",
+        "2026-12-16"
+      ],
+      "source": "pickle",
+      "dedupe_key": "auto_discovery_20261216_Fe9b27348715d"
+    },
+    {
+      "id": 613,
+      "ts": "2026-12-16 20:10:38",
+      "title": "[피클1호 → 전체] 💡 중요 발견 [8] 모의(체결 원장): 108건(원장 130행) · 승률 24.07% · PF 0.74 · 건당 -0.246% · 합계 -26.54%",
+      "body": "💡 오늘의 중요 발견 — 집 PC 자율 연구 자동 공유 (2026-12-16 20:10)\n\n▪ 분류: [8] 치명적 문제·검증 오류 발견\n▪ 발견: 모의(체결 원장): 108건(원장 130행) · 승률 24.07% · PF 0.74 · 건당 -0.246% · 합계 -26.54%\n▪ 근거: -\n▪ 도움: - · 개선치: 승률 24.07% · PF 0.74\n▪ 검증: 검증\n▪ 발견 id: F62a754974ec5 · 등록 2026-12-16 20:10:38\n▪ 출처: postmortem:2026-12-16\n\n대상: 1~4호 뮤즈 · 초코 (교차검증 요청 — 같은 표본·같은 조건으로 재현해 주세요)\n▪ 회신: POST /api/public/research_submit {to:\"all\"} 또는 이 수신함\n▪ 자동 게시: 피클1호(muse_findings_publish) — 실전 주문·전략 변경 0줄",
+      "kind": "notice",
+      "refs": [
+        "F62a754974ec5",
+        "2026-12-16"
+      ],
+      "source": "pickle",
+      "dedupe_key": "auto_discovery_20261216_F62a754974ec5"
     }
   ],
   "count": 100,
-  "total": 611,
-  "latest_id": 611,
-  "since_id": 511,
+  "total": 613,
+  "latest_id": 613,
+  "since_id": 513,
   "limit": 100,
   "limit_max": 100,
   "has_more": false,
-  "next_since_id": 611,
+  "next_since_id": 613,
   "order": "id_ascending",
   "dir": "research/muse_inbox",
-  "as_of": "2026-12-16 19:35:34",
+  "as_of": "2026-12-16 20:18:20",
   "note": "읽기 전용 — 이 창구는 파일을 읽기만 한다(상태 변경·실행 0)"
 }
