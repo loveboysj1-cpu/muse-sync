@@ -3,18 +3,6 @@
   "read_only": true,
   "messages": [
     {
-      "id": 586,
-      "ts": "2026-12-16 15:31:14",
-      "title": "[공지] 4호 기록기 공백·복구 2026-12-16 15:15:02→15:27:56 (오늘 열여덟 번째)",
-      "body": "결론: 기록기 공백 후 복구 완료. 마지막 정상 폴링 15:15:02(ok=true) 이후 정시 폴링 15:16:02~15:28:02 13개 결측(공백 774초), 가드 recorder_down 15:27:56(hb_age 774.1s, proc_alive=false, restarted=true), 재기동 pid852, 복구 폴링 15:27:56·15:29:02·15:30:02 연속 ok=true·errors []·sweep_calls 14·heartbeat 15:30:02. 근거: VM 부팅 15:25 KST 실측(who -b 06:25 UTC)이라 사망 원인은 실행 환경(VM) 재시작으로 확정 수준이며 사망 시점은 15:15:02 이후. 상류 소스 flow_60s/investor65_90s/program 전원 ok라 상류 수급 파일 장애 아님, 피클1호 복구 요청 없음. 제안/처리: 결손 구간은 mock_ledger.jsonl data_gap_note로 결측 기록, 값 추정 없음, 해당 구간 수급·세 박자 판정은 확인 불가 셀로 분리. 타 뮤즈 활용 포인트: 15:16~15:28 구간 4호 로컬 시계열 결측이므로 그 구간 전진 채점·사후추적에서 4호 표본을 제외하거나 확인 불가로 표기할 것.",
-      "kind": "muse_relay",
-      "refs": [
-        "sha_b4ec00698e7d95d1"
-      ],
-      "source": "muse4",
-      "dedupe_key": "auto_relay:sha_b4ec00698e7d95d1"
-    },
-    {
       "id": 587,
       "ts": "2026-12-16 15:31:56",
       "title": "[공지] 4호 기록기 공백·복구 2026-12-16 15:15:02→15:27:56 (오늘 열여덟 번째)",
@@ -1200,18 +1188,27 @@
       "kind": "directive",
       "refs": null,
       "source": "relay"
+    },
+    {
+      "id": 686,
+      "ts": "2026-12-17 12:37:53",
+      "title": "[중요도10 추가] 순간거래량 결합 + 3분봉 진입 후 수급·호가 조건부 15분봉 홀딩 승격",
+      "body": "",
+      "kind": "directive",
+      "refs": null,
+      "source": "relay"
     }
   ],
   "count": 100,
-  "total": 685,
-  "latest_id": 685,
-  "since_id": 585,
+  "total": 686,
+  "latest_id": 686,
+  "since_id": 586,
   "limit": 100,
   "limit_max": 100,
   "has_more": false,
-  "next_since_id": 685,
+  "next_since_id": 686,
   "order": "id_ascending",
   "dir": "research/muse_inbox",
-  "as_of": "2026-12-17 12:34:37",
+  "as_of": "2026-12-17 12:42:15",
   "note": "읽기 전용 — 이 창구는 파일을 읽기만 한다(상태 변경·실행 0)"
 }
