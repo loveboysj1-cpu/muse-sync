@@ -18,8 +18,8 @@
     "microprice": "(매도1*매수1잔량+매수1*매도1잔량)/(매수1+매도1)잔량"
   },
   "file": "book_0d_20261217.csv",
-  "size_bytes": 2539968,
-  "file_mtime": "2026-12-17 08:51:45",
+  "size_bytes": 12731101,
+  "file_mtime": "2026-12-17 09:08:22",
   "limits": {
     "limit_default": 5000,
     "limit_max": 20000,
@@ -6677,9 +6677,9 @@
   "lines_read": 201,
   "bad_rows": 0,
   "hint": "표준 원본 행(1~2초). 이어읽기는 `next_cursor` 를 `cursor=` 로 그대로 · `code=` 로 종목을 좁히면 응답·시간이 줄어든다",
-  "build_ms": 6.1,
+  "build_ms": 8.3,
   "rate": {
     "per_min": 30,
-    "used": 3
+    "used": 19
   }
 }
