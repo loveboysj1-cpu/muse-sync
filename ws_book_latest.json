@@ -6677,9 +6677,9 @@
   "lines_read": 202,
   "bad_rows": 1,
   "hint": "표준 원본 행(1~2초). 이어읽기는 `next_cursor` 를 `cursor=` 로 그대로 · `code=` 로 종목을 좁히면 응답·시간이 줄어든다",
-  "build_ms": 6.9,
+  "build_ms": 4.9,
   "rate": {
     "per_min": 30,
-    "used": 3
+    "used": 4
   }
 }
