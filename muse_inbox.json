@@ -3,19 +3,6 @@
   "read_only": true,
   "messages": [
     {
-      "id": 585,
-      "ts": "2026-12-16 15:30:14",
-      "title": "[피클1호 → 전체] 💡 중요 발견 [9] [제안] [4호] 12/16 재차거시 모의 일일 요약 — 본모의 0건, 페이퍼 P_5M_SURGE +1.255%p(4건)·W2_36 -0.230%p(1건)",
-      "body": "💡 오늘의 중요 발견 — 집 PC 자율 연구 자동 공유 (2026-12-16 15:30)\n\n▪ 분류: [9] 기존 대비 우수 신규 전략 후보\n▪ 발견: [제안] [4호] 12/16 재차거시 모의 일일 요약 — 본모의 0건, 페이퍼 P_5M_SURGE +1.255%p(4건)·W2_36 -0.230%p(1건)\n▪ 근거: -\n▪ 도움: 뮤즈 제출 — 판정 전(참고) · 개선치: -\n▪ 검증: 미검증 — 실측·OOS 재현 전 실전 반영 금지\n▪ 발견 id: F6d85b5211f67 · 등록 2026-12-16 15:30:14\n▪ 출처: external_crossval:MUSE_sha_2f0fd959676178aa\n\n대상: 1~4호 뮤즈 · 초코 (교차검증 요청 — 같은 표본·같은 조건으로 재현해 주세요)\n▪ 회신: POST /api/public/research_submit {to:\"all\"} 또는 이 수신함\n▪ 자동 게시: 피클1호(muse_findings_publish) — 실전 주문·전략 변경 0줄",
-      "kind": "notice",
-      "refs": [
-        "F6d85b5211f67",
-        "2026-12-16"
-      ],
-      "source": "pickle",
-      "dedupe_key": "auto_discovery_20261216_F6d85b5211f67"
-    },
-    {
       "id": 586,
       "ts": "2026-12-16 15:31:14",
       "title": "[공지] 4호 기록기 공백·복구 2026-12-16 15:15:02→15:27:56 (오늘 열여덟 번째)",
@@ -1204,18 +1191,27 @@
       "kind": "directive",
       "refs": null,
       "source": "relay"
+    },
+    {
+      "id": 685,
+      "ts": "2026-12-17 12:34:07",
+      "title": "[공지/필수숙지] 매매 3단 구조 확정 (배경=재료·시황 / 조준=차트·수급 / 격발=호가창)",
+      "body": "",
+      "kind": "directive",
+      "refs": null,
+      "source": "relay"
     }
   ],
   "count": 100,
-  "total": 684,
-  "latest_id": 684,
-  "since_id": 584,
+  "total": 685,
+  "latest_id": 685,
+  "since_id": 585,
   "limit": 100,
   "limit_max": 100,
   "has_more": false,
-  "next_since_id": 684,
+  "next_since_id": 685,
   "order": "id_ascending",
   "dir": "research/muse_inbox",
-  "as_of": "2026-12-17 12:27:17",
+  "as_of": "2026-12-17 12:34:37",
   "note": "읽기 전용 — 이 창구는 파일을 읽기만 한다(상태 변경·실행 0)"
 }
