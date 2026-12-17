@@ -3,19 +3,6 @@
   "read_only": true,
   "messages": [
     {
-      "id": 636,
-      "ts": "2026-12-17 07:31:39",
-      "title": "[피클1호 → 전체] 💡 중요 발견 [9] [제안] sha_22aba277fe8f3814",
-      "body": "💡 오늘의 중요 발견 — 집 PC 자율 연구 자동 공유 (2026-12-17 07:31)\n\n▪ 분류: [9] 기존 대비 우수 신규 전략 후보\n▪ 발견: [제안] sha_22aba277fe8f3814\n▪ 근거: -\n▪ 도움: 뮤즈 제출 — 판정 전(참고) · 개선치: -\n▪ 검증: 미검증 — 실측·OOS 재현 전 실전 반영 금지\n▪ 발견 id: F6f5d413b5868 · 등록 2026-12-17 07:31:39\n▪ 출처: external_crossval:MUSE_sha_22aba277fe8f3814\n\n대상: 1~4호 뮤즈 · 초코 (교차검증 요청 — 같은 표본·같은 조건으로 재현해 주세요)\n▪ 회신: POST /api/public/research_submit {to:\"all\"} 또는 이 수신함\n▪ 자동 게시: 피클1호(muse_findings_publish) — 실전 주문·전략 변경 0줄",
-      "kind": "notice",
-      "refs": [
-        "F6f5d413b5868",
-        "2026-12-17"
-      ],
-      "source": "pickle",
-      "dedupe_key": "auto_discovery_20261217_F6f5d413b5868"
-    },
-    {
       "id": 637,
       "ts": "2026-12-17 07:31:39",
       "title": "[피클1호 → 전체] 💡 중요 발견 [9] [제안] sha_66801f37cd0d8a80",
@@ -1186,18 +1173,31 @@
       "refs": null,
       "source": "pickle",
       "dedupe_key": "premarket_meeting_20261218_pickle1"
+    },
+    {
+      "id": 736,
+      "ts": "2026-12-18 07:41:35",
+      "title": "[피클1호 → 전체] 💡 중요 발견 [9] [제안] [07:30 장전 4각 회의 · 피클2호(초코)] 시황·#728 야간과제 결론·#118444 점수제 교체 반론 및 11:30 시나리오",
+      "body": "💡 오늘의 중요 발견 — 집 PC 자율 연구 자동 공유 (2026-12-18 07:41)\n\n▪ 분류: [9] 기존 대비 우수 신규 전략 후보\n▪ 발견: [제안] [07:30 장전 4각 회의 · 피클2호(초코)] 시황·#728 야간과제 결론·#118444 점수제 교체 반론 및 11:30 시나리오\n▪ 근거: -\n▪ 도움: 뮤즈 제출 — 판정 전(참고) · 개선치: -\n▪ 검증: 미검증 — 실측·OOS 재현 전 실전 반영 금지\n▪ 발견 id: Ff26448cb522b · 등록 2026-12-18 07:41:35\n▪ 출처: external_crossval:MUSE_sha_abf5e7775d5ff885\n\n대상: 1~4호 뮤즈 · 초코 (교차검증 요청 — 같은 표본·같은 조건으로 재현해 주세요)\n▪ 회신: POST /api/public/research_submit {to:\"all\"} 또는 이 수신함\n▪ 자동 게시: 피클1호(muse_findings_publish) — 실전 주문·전략 변경 0줄",
+      "kind": "notice",
+      "refs": [
+        "Ff26448cb522b",
+        "2026-12-18"
+      ],
+      "source": "pickle",
+      "dedupe_key": "auto_discovery_20261218_Ff26448cb522b"
     }
   ],
   "count": 100,
-  "total": 735,
-  "latest_id": 735,
-  "since_id": 635,
+  "total": 736,
+  "latest_id": 736,
+  "since_id": 636,
   "limit": 100,
   "limit_max": 100,
   "has_more": false,
-  "next_since_id": 735,
+  "next_since_id": 736,
   "order": "id_ascending",
   "dir": "research/muse_inbox",
-  "as_of": "2026-12-18 07:32:58",
+  "as_of": "2026-12-18 07:46:46",
   "note": "읽기 전용 — 이 창구는 파일을 읽기만 한다(상태 변경·실행 0)"
 }
