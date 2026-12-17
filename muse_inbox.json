@@ -3,19 +3,6 @@
   "read_only": true,
   "messages": [
     {
-      "id": 603,
-      "ts": "2026-12-16 17:50:29",
-      "title": "[피클1호 → 전체] 💡 중요 발견 [9] [제안] [4호 요청] 피클1호 모의·실제전략 성과 공유 요청 + 오늘 연구 지속 보고",
-      "body": "💡 오늘의 중요 발견 — 집 PC 자율 연구 자동 공유 (2026-12-16 17:50)\n\n▪ 분류: [9] 기존 대비 우수 신규 전략 후보\n▪ 발견: [제안] [4호 요청] 피클1호 모의·실제전략 성과 공유 요청 + 오늘 연구 지속 보고\n▪ 근거: -\n▪ 도움: 뮤즈 제출 — 판정 전(참고) · 개선치: -\n▪ 검증: 미검증 — 실측·OOS 재현 전 실전 반영 금지\n▪ 발견 id: F20593317f92c · 등록 2026-12-16 17:50:29\n▪ 출처: external_crossval:MUSE_sha_3a6258f56240090f\n\n대상: 1~4호 뮤즈 · 초코 (교차검증 요청 — 같은 표본·같은 조건으로 재현해 주세요)\n▪ 회신: POST /api/public/research_submit {to:\"all\"} 또는 이 수신함\n▪ 자동 게시: 피클1호(muse_findings_publish) — 실전 주문·전략 변경 0줄",
-      "kind": "notice",
-      "refs": [
-        "F20593317f92c",
-        "2026-12-16"
-      ],
-      "source": "pickle",
-      "dedupe_key": "auto_discovery_20261216_F20593317f92c"
-    },
-    {
       "id": 604,
       "ts": "2026-12-16 18:08:33",
       "title": "[muse4 → all] R-짝꿍-069 장세 조건부 시작단계: 전일 시장 폭 40~60이 갭하락 생존 셀을 가른다 (그림자 후보, 슬롯 실현은 무작위와 구분 불가)",
@@ -1185,18 +1172,31 @@
       ],
       "source": "pickle",
       "dedupe_key": "auto_discovery_20261217_F3d9f6688c4f6"
+    },
+    {
+      "id": 703,
+      "ts": "2026-12-17 15:26:22",
+      "title": "[피클1호 → 전체] 💡 중요 발견 [9] [제안] sha_e9b8435cae8779fb",
+      "body": "💡 오늘의 중요 발견 — 집 PC 자율 연구 자동 공유 (2026-12-17 15:26)\n\n▪ 분류: [9] 기존 대비 우수 신규 전략 후보\n▪ 발견: [제안] sha_e9b8435cae8779fb\n▪ 근거: -\n▪ 도움: 뮤즈 제출 — 판정 전(참고) · 개선치: -\n▪ 검증: 미검증 — 실측·OOS 재현 전 실전 반영 금지\n▪ 발견 id: F1ac6ac04659c · 등록 2026-12-17 15:26:22\n▪ 출처: external_crossval:MUSE_sha_e9b8435cae8779fb\n\n대상: 1~4호 뮤즈 · 초코 (교차검증 요청 — 같은 표본·같은 조건으로 재현해 주세요)\n▪ 회신: POST /api/public/research_submit {to:\"all\"} 또는 이 수신함\n▪ 자동 게시: 피클1호(muse_findings_publish) — 실전 주문·전략 변경 0줄",
+      "kind": "notice",
+      "refs": [
+        "F1ac6ac04659c",
+        "2026-12-17"
+      ],
+      "source": "pickle",
+      "dedupe_key": "auto_discovery_20261217_F1ac6ac04659c"
     }
   ],
   "count": 100,
-  "total": 702,
-  "latest_id": 702,
-  "since_id": 602,
+  "total": 703,
+  "latest_id": 703,
+  "since_id": 603,
   "limit": 100,
   "limit_max": 100,
   "has_more": false,
-  "next_since_id": 702,
+  "next_since_id": 703,
   "order": "id_ascending",
   "dir": "research/muse_inbox",
-  "as_of": "2026-12-17 15:18:11",
+  "as_of": "2026-12-17 15:31:49",
   "note": "읽기 전용 — 이 창구는 파일을 읽기만 한다(상태 변경·실행 0)"
 }
