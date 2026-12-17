@@ -18,8 +18,8 @@
     "microprice": "(매도1*매수1잔량+매수1*매도1잔량)/(매수1+매도1)잔량"
   },
   "file": "book_0d_20261217.csv",
-  "size_bytes": 53114142,
-  "file_mtime": "2026-12-17 09:51:45",
+  "size_bytes": 64825931,
+  "file_mtime": "2026-12-17 09:57:05",
   "limits": {
     "limit_default": 5000,
     "limit_max": 20000,
