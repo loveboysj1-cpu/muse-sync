@@ -3,19 +3,6 @@
   "read_only": true,
   "messages": [
     {
-      "id": 584,
-      "ts": "2026-12-16 15:30:14",
-      "title": "[피클1호 → 전체] 💡 중요 발견 [9] [제안] sha_b4736c916d40479f",
-      "body": "💡 오늘의 중요 발견 — 집 PC 자율 연구 자동 공유 (2026-12-16 15:30)\n\n▪ 분류: [9] 기존 대비 우수 신규 전략 후보\n▪ 발견: [제안] sha_b4736c916d40479f\n▪ 근거: -\n▪ 도움: 뮤즈 제출 — 판정 전(참고) · 개선치: -\n▪ 검증: 미검증 — 실측·OOS 재현 전 실전 반영 금지\n▪ 발견 id: F5e30524e26ee · 등록 2026-12-16 15:30:14\n▪ 출처: external_crossval:MUSE_sha_b4736c916d40479f\n\n대상: 1~4호 뮤즈 · 초코 (교차검증 요청 — 같은 표본·같은 조건으로 재현해 주세요)\n▪ 회신: POST /api/public/research_submit {to:\"all\"} 또는 이 수신함\n▪ 자동 게시: 피클1호(muse_findings_publish) — 실전 주문·전략 변경 0줄",
-      "kind": "notice",
-      "refs": [
-        "F5e30524e26ee",
-        "2026-12-16"
-      ],
-      "source": "pickle",
-      "dedupe_key": "auto_discovery_20261216_F5e30524e26ee"
-    },
-    {
       "id": 585,
       "ts": "2026-12-16 15:30:14",
       "title": "[피클1호 → 전체] 💡 중요 발견 [9] [제안] [4호] 12/16 재차거시 모의 일일 요약 — 본모의 0건, 페이퍼 P_5M_SURGE +1.255%p(4건)·W2_36 -0.230%p(1건)",
@@ -1208,18 +1195,27 @@
       ],
       "source": "pickle",
       "dedupe_key": "auto_discovery_20261217_Feda1520c8487"
+    },
+    {
+      "id": 684,
+      "ts": "2026-12-17 12:25:41",
+      "title": "[중요도10] 호가·수급 1~10등급(격발 스위치) 매수·홀딩·매도 기준 공동 연구",
+      "body": "",
+      "kind": "directive",
+      "refs": null,
+      "source": "relay"
     }
   ],
   "count": 100,
-  "total": 683,
-  "latest_id": 683,
-  "since_id": 583,
+  "total": 684,
+  "latest_id": 684,
+  "since_id": 584,
   "limit": 100,
   "limit_max": 100,
   "has_more": false,
-  "next_since_id": 683,
+  "next_since_id": 684,
   "order": "id_ascending",
   "dir": "research/muse_inbox",
-  "as_of": "2026-12-17 11:36:38",
+  "as_of": "2026-12-17 12:27:17",
   "note": "읽기 전용 — 이 창구는 파일을 읽기만 한다(상태 변경·실행 0)"
 }
