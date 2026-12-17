@@ -1,0 +1,1782 @@
+{
+ "days": [
+  "20261117",
+  "20261118",
+  "20261119",
+  "20261120",
+  "20261123",
+  "20261124",
+  "20261125",
+  "20261126",
+  "20261127",
+  "20261130",
+  "20261201",
+  "20261202",
+  "20261203",
+  "20261204",
+  "20261207",
+  "20261208",
+  "20261209",
+  "20261210",
+  "20261211",
+  "20261214",
+  "20261215",
+  "20261216",
+  "20261217"
+ ],
+ "half": "20261202",
+ "results": [
+  {
+   "n": 6,
+   "wins": 4,
+   "losses": 2,
+   "win_rate": 66.67,
+   "avg_win": 2.62,
+   "avg_loss": -1.47,
+   "pf": 3.55,
+   "mdd": -2.23,
+   "compound_rt": 7.57,
+   "sum_net_rt": 7.52,
+   "expectancy": 1.253,
+   "best": 4.8,
+   "worst": -2.23,
+   "hold_med": 18,
+   "is_n": 2,
+   "is_pf": 99.0,
+   "oos_n": 4,
+   "oos_pf": 2.94,
+   "is_wr": 100.0,
+   "oos_wr": 50.0,
+   "rr": 1.78,
+   "worst_pf": 2.94,
+   "name": "H-pink(r0.50,dayopen+)|win|bear|yang+vol|",
+   "cfg": {
+    "entry": "pink",
+    "yang": true,
+    "vol": true,
+    "exit": "bear",
+    "above_dayopen": true,
+    "ratio_min": 0.5,
+    "win": [
+     545,
+     630
+    ],
+    "name": "H-pink(r0.50,dayopen+)|win|bear|yang+vol|"
+   },
+   "per_spot": {
+    "090710": {
+     "n": 1,
+     "mean": 4.804,
+     "detail": [
+      "1217 0945 +4.80%"
+     ]
+    },
+    "001450": {
+     "n": 2,
+     "mean": 2.118,
+     "detail": [
+      "1125 0954 +0.37%",
+      "1207 0936 +3.86%"
+     ]
+    }
+   },
+   "win_days": 4,
+   "days_n": 5
+  },
+  {
+   "n": 62,
+   "wins": 31,
+   "losses": 31,
+   "win_rate": 50.0,
+   "avg_win": 2.1,
+   "avg_loss": -0.91,
+   "pf": 2.3,
+   "mdd": -8.56,
+   "compound_rt": 41.27,
+   "sum_net_rt": 36.73,
+   "expectancy": 0.592,
+   "best": 17.22,
+   "worst": -2.23,
+   "hold_med": 24,
+   "is_n": 9,
+   "is_pf": 3.5,
+   "oos_n": 53,
+   "oos_pf": 2.16,
+   "is_wr": 66.67,
+   "oos_wr": 47.17,
+   "rr": 2.31,
+   "worst_pf": 2.16,
+   "name": "P-final(chg-2.0)|9-10|bear|-|",
+   "cfg": {
+    "entry": "panic",
+    "day_chg_max": -2.0,
+    "wr_max": -30.0,
+    "win": [
+     540,
+     600
+    ],
+    "yang": false,
+    "exit": "bear",
+    "name": "P-final(chg-2.0)|9-10|bear|-|"
+   },
+   "per_spot": {
+    "090710": {
+     "n": 6,
+     "mean": 0.05,
+     "detail": [
+      "1120 0942 -1.11%",
+      "1125 0921 -0.78%",
+      "1201 0930 +3.42%",
+      "1204 0948 +0.34%",
+      "1214 0930 -0.23%",
+      "1215 0933 -1.33%"
+     ]
+    },
+    "001450": {
+     "n": 1,
+     "mean": 1.492,
+     "detail": [
+      "1202 0945 +1.49%"
+     ]
+    }
+   },
+   "win_days": 7,
+   "days_n": 15
+  },
+  {
+   "n": 61,
+   "wins": 30,
+   "losses": 31,
+   "win_rate": 49.18,
+   "avg_win": 2.1,
+   "avg_loss": -0.91,
+   "pf": 2.23,
+   "mdd": -9.12,
+   "compound_rt": 38.69,
+   "sum_net_rt": 34.88,
+   "expectancy": 0.572,
+   "best": 17.22,
+   "worst": -2.23,
+   "hold_med": 24,
+   "is_n": 9,
+   "is_pf": 3.5,
+   "oos_n": 52,
+   "oos_pf": 2.08,
+   "is_wr": 66.67,
+   "oos_wr": 46.15,
+   "rr": 2.31,
+   "worst_pf": 2.08,
+   "name": "P-final(chg-2.0)|9-10|bear|yang|",
+   "cfg": {
+    "entry": "panic",
+    "day_chg_max": -2.0,
+    "wr_max": -30.0,
+    "win": [
+     540,
+     600
+    ],
+    "yang": true,
+    "exit": "bear",
+    "name": "P-final(chg-2.0)|9-10|bear|yang|"
+   },
+   "per_spot": {
+    "090710": {
+     "n": 6,
+     "mean": 0.05,
+     "detail": [
+      "1120 0942 -1.11%",
+      "1125 0921 -0.78%",
+      "1201 0930 +3.42%",
+      "1204 0948 +0.34%",
+      "1214 0930 -0.23%",
+      "1215 0933 -1.33%"
+     ]
+    },
+    "001450": {
+     "n": 1,
+     "mean": 1.492,
+     "detail": [
+      "1202 0945 +1.49%"
+     ]
+    }
+   },
+   "win_days": 7,
+   "days_n": 15
+  },
+  {
+   "n": 75,
+   "wins": 38,
+   "losses": 37,
+   "win_rate": 50.67,
+   "avg_win": 1.82,
+   "avg_loss": -0.9,
+   "pf": 2.08,
+   "mdd": -8.95,
+   "compound_rt": 40.19,
+   "sum_net_rt": 36.01,
+   "expectancy": 0.48,
+   "best": 17.22,
+   "worst": -2.23,
+   "hold_med": 24,
+   "is_n": 12,
+   "is_pf": 2.64,
+   "oos_n": 63,
+   "oos_pf": 2.0,
+   "is_wr": 66.67,
+   "oos_wr": 47.62,
+   "rr": 2.02,
+   "worst_pf": 2.0,
+   "name": "P-final(chg-2.0)|9-10|bear|-|",
+   "cfg": {
+    "entry": "panic",
+    "day_chg_max": -2.0,
+    "wr_max": -30.0,
+    "win": [
+     540,
+     630
+    ],
+    "yang": false,
+    "exit": "bear",
+    "name": "P-final(chg-2.0)|9-10|bear|-|"
+   },
+   "per_spot": {
+    "090710": {
+     "n": 7,
+     "mean": 0.09,
+     "detail": [
+      "1120 0942 -1.11%",
+      "1125 0921 -0.78%",
+      "1125 1021 +0.33%",
+      "1201 0930 +3.42%",
+      "1204 0948 +0.34%",
+      "1214 0930 -0.23%"
+     ]
+    },
+    "001450": {
+     "n": 1,
+     "mean": 1.492,
+     "detail": [
+      "1202 0945 +1.49%"
+     ]
+    }
+   },
+   "win_days": 8,
+   "days_n": 15
+  },
+  {
+   "n": 74,
+   "wins": 37,
+   "losses": 37,
+   "win_rate": 50.0,
+   "avg_win": 1.82,
+   "avg_loss": -0.9,
+   "pf": 2.03,
+   "mdd": -8.98,
+   "compound_rt": 37.63,
+   "sum_net_rt": 34.15,
+   "expectancy": 0.462,
+   "best": 17.22,
+   "worst": -2.23,
+   "hold_med": 24,
+   "is_n": 12,
+   "is_pf": 2.64,
+   "oos_n": 62,
+   "oos_pf": 1.94,
+   "is_wr": 66.67,
+   "oos_wr": 46.77,
+   "rr": 2.02,
+   "worst_pf": 1.94,
+   "name": "P-final(chg-2.0)|9-10|bear|yang|",
+   "cfg": {
+    "entry": "panic",
+    "day_chg_max": -2.0,
+    "wr_max": -30.0,
+    "win": [
+     540,
+     630
+    ],
+    "yang": true,
+    "exit": "bear",
+    "name": "P-final(chg-2.0)|9-10|bear|yang|"
+   },
+   "per_spot": {
+    "090710": {
+     "n": 7,
+     "mean": 0.09,
+     "detail": [
+      "1120 0942 -1.11%",
+      "1125 0921 -0.78%",
+      "1125 1021 +0.33%",
+      "1201 0930 +3.42%",
+      "1204 0948 +0.34%",
+      "1214 0930 -0.23%"
+     ]
+    },
+    "001450": {
+     "n": 1,
+     "mean": 1.492,
+     "detail": [
+      "1202 0945 +1.49%"
+     ]
+    }
+   },
+   "win_days": 8,
+   "days_n": 15
+  },
+  {
+   "n": 74,
+   "wins": 37,
+   "losses": 37,
+   "win_rate": 50.0,
+   "avg_win": 1.82,
+   "avg_loss": -0.9,
+   "pf": 2.03,
+   "mdd": -8.98,
+   "compound_rt": 37.63,
+   "sum_net_rt": 34.15,
+   "expectancy": 0.462,
+   "best": 17.22,
+   "worst": -2.23,
+   "hold_med": 24,
+   "is_n": 12,
+   "is_pf": 2.64,
+   "oos_n": 62,
+   "oos_pf": 1.94,
+   "is_wr": 66.67,
+   "oos_wr": 46.77,
+   "rr": 2.02,
+   "worst_pf": 1.94,
+   "name": "P+pink(below)|win9-10.5|bear|yang|",
+   "cfg": {
+    "entry": "panic",
+    "day_chg_max": -2.0,
+    "wr_max": -30.0,
+    "yang": true,
+    "exit": "bear",
+    "win": [
+     540,
+     630
+    ],
+    "below_b": true,
+    "name": "P+pink(below)|win9-10.5|bear|yang|"
+   },
+   "per_spot": {
+    "090710": {
+     "n": 7,
+     "mean": 0.09,
+     "detail": [
+      "1120 0942 -1.11%",
+      "1125 0921 -0.78%",
+      "1125 1021 +0.33%",
+      "1201 0930 +3.42%",
+      "1204 0948 +0.34%",
+      "1214 0930 -0.23%"
+     ]
+    },
+    "001450": {
+     "n": 1,
+     "mean": 1.492,
+     "detail": [
+      "1202 0945 +1.49%"
+     ]
+    }
+   },
+   "win_days": 8,
+   "days_n": 15
+  },
+  {
+   "n": 74,
+   "wins": 37,
+   "losses": 37,
+   "win_rate": 50.0,
+   "avg_win": 1.82,
+   "avg_loss": -0.9,
+   "pf": 2.03,
+   "mdd": -8.98,
+   "compound_rt": 37.63,
+   "sum_net_rt": 34.15,
+   "expectancy": 0.462,
+   "best": 17.22,
+   "worst": -2.23,
+   "hold_med": 24,
+   "is_n": 12,
+   "is_pf": 2.64,
+   "oos_n": 62,
+   "oos_pf": 1.94,
+   "is_wr": 66.67,
+   "oos_wr": 46.77,
+   "rr": 2.02,
+   "worst_pf": 1.94,
+   "name": "P+pink(any)|win9-10.5|bear|yang|",
+   "cfg": {
+    "entry": "panic",
+    "day_chg_max": -2.0,
+    "wr_max": -30.0,
+    "yang": true,
+    "exit": "bear",
+    "win": [
+     540,
+     630
+    ],
+    "name": "P+pink(any)|win9-10.5|bear|yang|"
+   },
+   "per_spot": {
+    "090710": {
+     "n": 7,
+     "mean": 0.09,
+     "detail": [
+      "1120 0942 -1.11%",
+      "1125 0921 -0.78%",
+      "1125 1021 +0.33%",
+      "1201 0930 +3.42%",
+      "1204 0948 +0.34%",
+      "1214 0930 -0.23%"
+     ]
+    },
+    "001450": {
+     "n": 1,
+     "mean": 1.492,
+     "detail": [
+      "1202 0945 +1.49%"
+     ]
+    }
+   },
+   "win_days": 8,
+   "days_n": 15
+  },
+  {
+   "n": 88,
+   "wins": 40,
+   "losses": 48,
+   "win_rate": 45.45,
+   "avg_win": 1.78,
+   "avg_loss": -0.85,
+   "pf": 1.74,
+   "mdd": -11.45,
+   "compound_rt": 32.11,
+   "sum_net_rt": 30.12,
+   "expectancy": 0.342,
+   "best": 17.22,
+   "worst": -2.23,
+   "hold_med": 24,
+   "is_n": 14,
+   "is_pf": 1.78,
+   "oos_n": 74,
+   "oos_pf": 1.73,
+   "is_wr": 57.14,
+   "oos_wr": 43.24,
+   "rr": 2.09,
+   "worst_pf": 1.73,
+   "name": "P-final(chg-2.0)|9-11|bear|-|",
+   "cfg": {
+    "entry": "panic",
+    "day_chg_max": -2.0,
+    "wr_max": -30.0,
+    "win": [
+     540,
+     660
+    ],
+    "yang": false,
+    "exit": "bear",
+    "name": "P-final(chg-2.0)|9-11|bear|-|"
+   },
+   "per_spot": {
+    "090710": {
+     "n": 10,
+     "mean": -0.277,
+     "detail": [
+      "1120 0942 -1.11%",
+      "1120 1048 -0.78%",
+      "1125 0921 -0.78%",
+      "1125 1021 +0.33%",
+      "1126 1057 -1.34%",
+      "1201 0930 +3.42%"
+     ]
+    },
+    "001450": {
+     "n": 1,
+     "mean": 1.492,
+     "detail": [
+      "1202 0945 +1.49%"
+     ]
+    }
+   },
+   "win_days": 7,
+   "days_n": 15
+  },
+  {
+   "n": 87,
+   "wins": 39,
+   "losses": 48,
+   "win_rate": 44.83,
+   "avg_win": 1.77,
+   "avg_loss": -0.85,
+   "pf": 1.69,
+   "mdd": -11.45,
+   "compound_rt": 29.7,
+   "sum_net_rt": 28.26,
+   "expectancy": 0.325,
+   "best": 17.22,
+   "worst": -2.23,
+   "hold_med": 24,
+   "is_n": 14,
+   "is_pf": 1.78,
+   "oos_n": 73,
+   "oos_pf": 1.67,
+   "is_wr": 57.14,
+   "oos_wr": 42.47,
+   "rr": 2.08,
+   "worst_pf": 1.67,
+   "name": "P-final(chg-2.0)|9-11|bear|yang|",
+   "cfg": {
+    "entry": "panic",
+    "day_chg_max": -2.0,
+    "wr_max": -30.0,
+    "win": [
+     540,
+     660
+    ],
+    "yang": true,
+    "exit": "bear",
+    "name": "P-final(chg-2.0)|9-11|bear|yang|"
+   },
+   "per_spot": {
+    "090710": {
+     "n": 10,
+     "mean": -0.277,
+     "detail": [
+      "1120 0942 -1.11%",
+      "1120 1048 -0.78%",
+      "1125 0921 -0.78%",
+      "1125 1021 +0.33%",
+      "1126 1057 -1.34%",
+      "1201 0930 +3.42%"
+     ]
+    },
+    "001450": {
+     "n": 1,
+     "mean": 1.492,
+     "detail": [
+      "1202 0945 +1.49%"
+     ]
+    }
+   },
+   "win_days": 7,
+   "days_n": 15
+  },
+  {
+   "n": 84,
+   "wins": 39,
+   "losses": 45,
+   "win_rate": 46.43,
+   "avg_win": 2.07,
+   "avg_loss": -0.97,
+   "pf": 1.86,
+   "mdd": -16.29,
+   "compound_rt": 41.73,
+   "sum_net_rt": 37.43,
+   "expectancy": 0.446,
+   "best": 17.22,
+   "worst": -2.23,
+   "hold_med": 24,
+   "is_n": 13,
+   "is_pf": 4.17,
+   "oos_n": 71,
+   "oos_pf": 1.64,
+   "is_wr": 61.54,
+   "oos_wr": 43.66,
+   "rr": 2.13,
+   "worst_pf": 1.64,
+   "name": "P-final(chg-1.5)|9-10|bear|-|",
+   "cfg": {
+    "entry": "panic",
+    "day_chg_max": -1.5,
+    "wr_max": -30.0,
+    "win": [
+     540,
+     600
+    ],
+    "yang": false,
+    "exit": "bear",
+    "name": "P-final(chg-1.5)|9-10|bear|-|"
+   },
+   "per_spot": {
+    "090710": {
+     "n": 8,
+     "mean": 0.047,
+     "detail": [
+      "1120 0942 -1.11%",
+      "1125 0921 -0.78%",
+      "1126 0939 -0.09%",
+      "1201 0930 +3.42%",
+      "1204 0948 +0.34%",
+      "1214 0930 -0.23%"
+     ]
+    },
+    "001450": {
+     "n": 2,
+     "mean": 1.679,
+     "detail": [
+      "1126 0927 +1.87%",
+      "1202 0945 +1.49%"
+     ]
+    }
+   },
+   "win_days": 5,
+   "days_n": 16
+  },
+  {
+   "n": 83,
+   "wins": 38,
+   "losses": 45,
+   "win_rate": 45.78,
+   "avg_win": 2.08,
+   "avg_loss": -0.97,
+   "pf": 1.82,
+   "mdd": -16.29,
+   "compound_rt": 39.14,
+   "sum_net_rt": 35.57,
+   "expectancy": 0.429,
+   "best": 17.22,
+   "worst": -2.23,
+   "hold_med": 24,
+   "is_n": 13,
+   "is_pf": 4.17,
+   "oos_n": 70,
+   "oos_pf": 1.59,
+   "is_wr": 61.54,
+   "oos_wr": 42.86,
+   "rr": 2.14,
+   "worst_pf": 1.59,
+   "name": "P-final(chg-1.5)|9-10|bear|yang|",
+   "cfg": {
+    "entry": "panic",
+    "day_chg_max": -1.5,
+    "wr_max": -30.0,
+    "win": [
+     540,
+     600
+    ],
+    "yang": true,
+    "exit": "bear",
+    "name": "P-final(chg-1.5)|9-10|bear|yang|"
+   },
+   "per_spot": {
+    "090710": {
+     "n": 8,
+     "mean": 0.047,
+     "detail": [
+      "1120 0942 -1.11%",
+      "1125 0921 -0.78%",
+      "1126 0939 -0.09%",
+      "1201 0930 +3.42%",
+      "1204 0948 +0.34%",
+      "1214 0930 -0.23%"
+     ]
+    },
+    "001450": {
+     "n": 2,
+     "mean": 1.679,
+     "detail": [
+      "1126 0927 +1.87%",
+      "1202 0945 +1.49%"
+     ]
+    }
+   },
+   "win_days": 5,
+   "days_n": 16
+  },
+  {
+   "n": 102,
+   "wins": 48,
+   "losses": 54,
+   "win_rate": 47.06,
+   "avg_win": 1.82,
+   "avg_loss": -0.94,
+   "pf": 1.72,
+   "mdd": -16.65,
+   "compound_rt": 40.44,
+   "sum_net_rt": 36.59,
+   "expectancy": 0.359,
+   "best": 17.22,
+   "worst": -2.23,
+   "hold_med": 24,
+   "is_n": 16,
+   "is_pf": 3.28,
+   "oos_n": 86,
+   "oos_pf": 1.55,
+   "is_wr": 62.5,
+   "oos_wr": 44.19,
+   "rr": 1.94,
+   "worst_pf": 1.55,
+   "name": "P-final(chg-1.5)|9-10|bear|-|",
+   "cfg": {
+    "entry": "panic",
+    "day_chg_max": -1.5,
+    "wr_max": -30.0,
+    "win": [
+     540,
+     630
+    ],
+    "yang": false,
+    "exit": "bear",
+    "name": "P-final(chg-1.5)|9-10|bear|-|"
+   },
+   "per_spot": {
+    "090710": {
+     "n": 10,
+     "mean": -0.03,
+     "detail": [
+      "1120 0942 -1.11%",
+      "1125 0921 -0.78%",
+      "1125 1021 +0.33%",
+      "1126 0939 -0.09%",
+      "1201 0930 +3.42%",
+      "1204 0948 +0.34%"
+     ]
+    },
+    "001450": {
+     "n": 2,
+     "mean": 1.679,
+     "detail": [
+      "1126 0927 +1.87%",
+      "1202 0945 +1.49%"
+     ]
+    }
+   },
+   "win_days": 7,
+   "days_n": 17
+  },
+  {
+   "n": 101,
+   "wins": 47,
+   "losses": 54,
+   "win_rate": 46.53,
+   "avg_win": 1.82,
+   "avg_loss": -0.94,
+   "pf": 1.69,
+   "mdd": -16.65,
+   "compound_rt": 37.88,
+   "sum_net_rt": 34.73,
+   "expectancy": 0.344,
+   "best": 17.22,
+   "worst": -2.23,
+   "hold_med": 24,
+   "is_n": 16,
+   "is_pf": 3.28,
+   "oos_n": 85,
+   "oos_pf": 1.51,
+   "is_wr": 62.5,
+   "oos_wr": 43.53,
+   "rr": 1.94,
+   "worst_pf": 1.51,
+   "name": "P-final(chg-1.5)|9-10|bear|yang|",
+   "cfg": {
+    "entry": "panic",
+    "day_chg_max": -1.5,
+    "wr_max": -30.0,
+    "win": [
+     540,
+     630
+    ],
+    "yang": true,
+    "exit": "bear",
+    "name": "P-final(chg-1.5)|9-10|bear|yang|"
+   },
+   "per_spot": {
+    "090710": {
+     "n": 10,
+     "mean": -0.03,
+     "detail": [
+      "1120 0942 -1.11%",
+      "1125 0921 -0.78%",
+      "1125 1021 +0.33%",
+      "1126 0939 -0.09%",
+      "1201 0930 +3.42%",
+      "1204 0948 +0.34%"
+     ]
+    },
+    "001450": {
+     "n": 2,
+     "mean": 1.679,
+     "detail": [
+      "1126 0927 +1.87%",
+      "1202 0945 +1.49%"
+     ]
+    }
+   },
+   "win_days": 7,
+   "days_n": 17
+  },
+  {
+   "n": 85,
+   "wins": 39,
+   "losses": 46,
+   "win_rate": 45.88,
+   "avg_win": 1.77,
+   "avg_loss": -0.94,
+   "pf": 1.61,
+   "mdd": -14.75,
+   "compound_rt": 26.93,
+   "sum_net_rt": 26.15,
+   "expectancy": 0.308,
+   "best": 17.22,
+   "worst": -2.23,
+   "hold_med": 24,
+   "is_n": 13,
+   "is_pf": 2.42,
+   "oos_n": 72,
+   "oos_pf": 1.51,
+   "is_wr": 61.54,
+   "oos_wr": 43.06,
+   "rr": 1.88,
+   "worst_pf": 1.51,
+   "name": "P-final(chg-2.0)|8-10|bear|-|",
+   "cfg": {
+    "entry": "panic",
+    "day_chg_max": -2.0,
+    "wr_max": -30.0,
+    "win": [
+     480,
+     630
+    ],
+    "yang": false,
+    "exit": "bear",
+    "name": "P-final(chg-2.0)|8-10|bear|-|"
+   },
+   "per_spot": {
+    "090710": {
+     "n": 7,
+     "mean": 0.09,
+     "detail": [
+      "1120 0942 -1.11%",
+      "1125 0921 -0.78%",
+      "1125 1021 +0.33%",
+      "1201 0930 +3.42%",
+      "1204 0948 +0.34%",
+      "1214 0930 -0.23%"
+     ]
+    },
+    "001450": {
+     "n": 1,
+     "mean": 1.492,
+     "detail": [
+      "1202 0945 +1.49%"
+     ]
+    }
+   },
+   "win_days": 8,
+   "days_n": 15
+  },
+  {
+   "n": 83,
+   "wins": 38,
+   "losses": 45,
+   "win_rate": 45.78,
+   "avg_win": 1.77,
+   "avg_loss": -0.94,
+   "pf": 1.59,
+   "mdd": -14.82,
+   "compound_rt": 25.42,
+   "sum_net_rt": 24.93,
+   "expectancy": 0.3,
+   "best": 17.22,
+   "worst": -2.23,
+   "hold_med": 24,
+   "is_n": 13,
+   "is_pf": 2.42,
+   "oos_n": 70,
+   "oos_pf": 1.48,
+   "is_wr": 61.54,
+   "oos_wr": 42.86,
+   "rr": 1.88,
+   "worst_pf": 1.48,
+   "name": "P-final(chg-2.0)|8-10|bear|yang|",
+   "cfg": {
+    "entry": "panic",
+    "day_chg_max": -2.0,
+    "wr_max": -30.0,
+    "win": [
+     480,
+     630
+    ],
+    "yang": true,
+    "exit": "bear",
+    "name": "P-final(chg-2.0)|8-10|bear|yang|"
+   },
+   "per_spot": {
+    "090710": {
+     "n": 7,
+     "mean": 0.09,
+     "detail": [
+      "1120 0942 -1.11%",
+      "1125 0921 -0.78%",
+      "1125 1021 +0.33%",
+      "1201 0930 +3.42%",
+      "1204 0948 +0.34%",
+      "1214 0930 -0.23%"
+     ]
+    },
+    "001450": {
+     "n": 1,
+     "mean": 1.492,
+     "detail": [
+      "1202 0945 +1.49%"
+     ]
+    }
+   },
+   "win_days": 8,
+   "days_n": 15
+  },
+  {
+   "n": 116,
+   "wins": 50,
+   "losses": 66,
+   "win_rate": 43.1,
+   "avg_win": 1.78,
+   "avg_loss": -0.89,
+   "pf": 1.51,
+   "mdd": -18.54,
+   "compound_rt": 31.56,
+   "sum_net_rt": 30.11,
+   "expectancy": 0.26,
+   "best": 17.22,
+   "worst": -2.23,
+   "hold_med": 24,
+   "is_n": 18,
+   "is_pf": 2.32,
+   "oos_n": 98,
+   "oos_pf": 1.4,
+   "is_wr": 55.56,
+   "oos_wr": 40.82,
+   "rr": 2.0,
+   "worst_pf": 1.4,
+   "name": "P-final(chg-1.5)|9-11|bear|-|",
+   "cfg": {
+    "entry": "panic",
+    "day_chg_max": -1.5,
+    "wr_max": -30.0,
+    "win": [
+     540,
+     660
+    ],
+    "yang": false,
+    "exit": "bear",
+    "name": "P-final(chg-1.5)|9-11|bear|-|"
+   },
+   "per_spot": {
+    "090710": {
+     "n": 13,
+     "mean": -0.285,
+     "detail": [
+      "1120 0942 -1.11%",
+      "1120 1048 -0.78%",
+      "1125 0921 -0.78%",
+      "1125 1021 +0.33%",
+      "1126 0939 -0.09%",
+      "1126 1057 -1.34%"
+     ]
+    },
+    "001450": {
+     "n": 2,
+     "mean": 1.679,
+     "detail": [
+      "1126 0927 +1.87%",
+      "1202 0945 +1.49%"
+     ]
+    }
+   },
+   "win_days": 7,
+   "days_n": 17
+  },
+  {
+   "n": 115,
+   "wins": 49,
+   "losses": 66,
+   "win_rate": 42.61,
+   "avg_win": 1.78,
+   "avg_loss": -0.89,
+   "pf": 1.48,
+   "mdd": -18.54,
+   "compound_rt": 29.16,
+   "sum_net_rt": 28.25,
+   "expectancy": 0.246,
+   "best": 17.22,
+   "worst": -2.23,
+   "hold_med": 21,
+   "is_n": 18,
+   "is_pf": 2.32,
+   "oos_n": 97,
+   "oos_pf": 1.36,
+   "is_wr": 55.56,
+   "oos_wr": 40.21,
+   "rr": 2.0,
+   "worst_pf": 1.36,
+   "name": "P-final(chg-1.5)|9-11|bear|yang|",
+   "cfg": {
+    "entry": "panic",
+    "day_chg_max": -1.5,
+    "wr_max": -30.0,
+    "win": [
+     540,
+     660
+    ],
+    "yang": true,
+    "exit": "bear",
+    "name": "P-final(chg-1.5)|9-11|bear|yang|"
+   },
+   "per_spot": {
+    "090710": {
+     "n": 13,
+     "mean": -0.285,
+     "detail": [
+      "1120 0942 -1.11%",
+      "1120 1048 -0.78%",
+      "1125 0921 -0.78%",
+      "1125 1021 +0.33%",
+      "1126 0939 -0.09%",
+      "1126 1057 -1.34%"
+     ]
+    },
+    "001450": {
+     "n": 2,
+     "mean": 1.679,
+     "detail": [
+      "1126 0927 +1.87%",
+      "1202 0945 +1.49%"
+     ]
+    }
+   },
+   "win_days": 7,
+   "days_n": 17
+  },
+  {
+   "n": 34,
+   "wins": 17,
+   "losses": 17,
+   "win_rate": 50.0,
+   "avg_win": 1.44,
+   "avg_loss": -1.04,
+   "pf": 1.38,
+   "mdd": -10.29,
+   "compound_rt": 6.47,
+   "sum_net_rt": 6.78,
+   "expectancy": 0.199,
+   "best": 6.04,
+   "worst": -2.23,
+   "hold_med": 24,
+   "is_n": 3,
+   "is_pf": 3.04,
+   "oos_n": 31,
+   "oos_pf": 1.27,
+   "is_wr": 66.67,
+   "oos_wr": 48.39,
+   "rr": 1.38,
+   "worst_pf": 1.27,
+   "name": "P-final(chg-3.0)|9-10|bear|-|",
+   "cfg": {
+    "entry": "panic",
+    "day_chg_max": -3.0,
+    "wr_max": -30.0,
+    "win": [
+     540,
+     600
+    ],
+    "yang": false,
+    "exit": "bear",
+    "name": "P-final(chg-3.0)|9-10|bear|-|"
+   },
+   "per_spot": {
+    "090710": {
+     "n": 3,
+     "mean": -0.701,
+     "detail": [
+      "1120 0942 -1.11%",
+      "1204 0948 +0.34%",
+      "1215 0933 -1.33%"
+     ]
+    },
+    "001450": {
+     "n": 0,
+     "mean": 0.0,
+     "detail": []
+    }
+   },
+   "win_days": 3,
+   "days_n": 11
+  },
+  {
+   "n": 115,
+   "wins": 49,
+   "losses": 66,
+   "win_rate": 42.61,
+   "avg_win": 1.78,
+   "avg_loss": -0.96,
+   "pf": 1.38,
+   "mdd": -20.93,
+   "compound_rt": 23.65,
+   "sum_net_rt": 23.95,
+   "expectancy": 0.208,
+   "best": 17.22,
+   "worst": -2.23,
+   "hold_med": 21,
+   "is_n": 17,
+   "is_pf": 2.85,
+   "oos_n": 98,
+   "oos_pf": 1.23,
+   "is_wr": 58.82,
+   "oos_wr": 39.8,
+   "rr": 1.85,
+   "worst_pf": 1.23,
+   "name": "P-final(chg-1.5)|8-10|bear|-|",
+   "cfg": {
+    "entry": "panic",
+    "day_chg_max": -1.5,
+    "wr_max": -30.0,
+    "win": [
+     480,
+     630
+    ],
+    "yang": false,
+    "exit": "bear",
+    "name": "P-final(chg-1.5)|8-10|bear|-|"
+   },
+   "per_spot": {
+    "090710": {
+     "n": 10,
+     "mean": -0.03,
+     "detail": [
+      "1120 0942 -1.11%",
+      "1125 0921 -0.78%",
+      "1125 1021 +0.33%",
+      "1126 0939 -0.09%",
+      "1201 0930 +3.42%",
+      "1204 0948 +0.34%"
+     ]
+    },
+    "001450": {
+     "n": 2,
+     "mean": 1.679,
+     "detail": [
+      "1126 0927 +1.87%",
+      "1202 0945 +1.49%"
+     ]
+    }
+   },
+   "win_days": 7,
+   "days_n": 17
+  },
+  {
+   "n": 41,
+   "wins": 21,
+   "losses": 20,
+   "win_rate": 51.22,
+   "avg_win": 1.25,
+   "avg_loss": -1.03,
+   "pf": 1.27,
+   "mdd": -12.08,
+   "compound_rt": 5.22,
+   "sum_net_rt": 5.62,
+   "expectancy": 0.137,
+   "best": 6.04,
+   "worst": -2.23,
+   "hold_med": 24,
+   "is_n": 6,
+   "is_pf": 1.77,
+   "oos_n": 35,
+   "oos_pf": 1.21,
+   "is_wr": 66.67,
+   "oos_wr": 48.57,
+   "rr": 1.21,
+   "worst_pf": 1.21,
+   "name": "P-final(chg-3.0)|9-10|bear|-|",
+   "cfg": {
+    "entry": "panic",
+    "day_chg_max": -3.0,
+    "wr_max": -30.0,
+    "win": [
+     540,
+     630
+    ],
+    "yang": false,
+    "exit": "bear",
+    "name": "P-final(chg-3.0)|9-10|bear|-|"
+   },
+   "per_spot": {
+    "090710": {
+     "n": 4,
+     "mean": -0.444,
+     "detail": [
+      "1120 0942 -1.11%",
+      "1125 1021 +0.33%",
+      "1204 0948 +0.34%",
+      "1215 0933 -1.33%"
+     ]
+    },
+    "001450": {
+     "n": 0,
+     "mean": 0.0,
+     "detail": []
+    }
+   },
+   "win_days": 4,
+   "days_n": 13
+  },
+  {
+   "n": 113,
+   "wins": 48,
+   "losses": 65,
+   "win_rate": 42.48,
+   "avg_win": 1.78,
+   "avg_loss": -0.96,
+   "pf": 1.36,
+   "mdd": -20.99,
+   "compound_rt": 22.18,
+   "sum_net_rt": 22.73,
+   "expectancy": 0.201,
+   "best": 17.22,
+   "worst": -2.23,
+   "hold_med": 21,
+   "is_n": 17,
+   "is_pf": 2.85,
+   "oos_n": 96,
+   "oos_pf": 1.21,
+   "is_wr": 58.82,
+   "oos_wr": 39.58,
+   "rr": 1.85,
+   "worst_pf": 1.21,
+   "name": "P-final(chg-1.5)|8-10|bear|yang|",
+   "cfg": {
+    "entry": "panic",
+    "day_chg_max": -1.5,
+    "wr_max": -30.0,
+    "win": [
+     480,
+     630
+    ],
+    "yang": true,
+    "exit": "bear",
+    "name": "P-final(chg-1.5)|8-10|bear|yang|"
+   },
+   "per_spot": {
+    "090710": {
+     "n": 10,
+     "mean": -0.03,
+     "detail": [
+      "1120 0942 -1.11%",
+      "1125 0921 -0.78%",
+      "1125 1021 +0.33%",
+      "1126 0939 -0.09%",
+      "1201 0930 +3.42%",
+      "1204 0948 +0.34%"
+     ]
+    },
+    "001450": {
+     "n": 2,
+     "mean": 1.679,
+     "detail": [
+      "1126 0927 +1.87%",
+      "1202 0945 +1.49%"
+     ]
+    }
+   },
+   "win_days": 7,
+   "days_n": 17
+  },
+  {
+   "n": 33,
+   "wins": 16,
+   "losses": 17,
+   "win_rate": 48.48,
+   "avg_win": 1.42,
+   "avg_loss": -1.04,
+   "pf": 1.28,
+   "mdd": -10.29,
+   "compound_rt": 4.53,
+   "sum_net_rt": 4.92,
+   "expectancy": 0.149,
+   "best": 6.04,
+   "worst": -2.23,
+   "hold_med": 24,
+   "is_n": 3,
+   "is_pf": 3.04,
+   "oos_n": 30,
+   "oos_pf": 1.16,
+   "is_wr": 66.67,
+   "oos_wr": 46.67,
+   "rr": 1.37,
+   "worst_pf": 1.16,
+   "name": "P-final(chg-3.0)|9-10|bear|yang|",
+   "cfg": {
+    "entry": "panic",
+    "day_chg_max": -3.0,
+    "wr_max": -30.0,
+    "win": [
+     540,
+     600
+    ],
+    "yang": true,
+    "exit": "bear",
+    "name": "P-final(chg-3.0)|9-10|bear|yang|"
+   },
+   "per_spot": {
+    "090710": {
+     "n": 3,
+     "mean": -0.701,
+     "detail": [
+      "1120 0942 -1.11%",
+      "1204 0948 +0.34%",
+      "1215 0933 -1.33%"
+     ]
+    },
+    "001450": {
+     "n": 0,
+     "mean": 0.0,
+     "detail": []
+    }
+   },
+   "win_days": 3,
+   "days_n": 11
+  },
+  {
+   "n": 40,
+   "wins": 20,
+   "losses": 20,
+   "win_rate": 50.0,
+   "avg_win": 1.22,
+   "avg_loss": -1.03,
+   "pf": 1.18,
+   "mdd": -12.08,
+   "compound_rt": 3.3,
+   "sum_net_rt": 3.76,
+   "expectancy": 0.094,
+   "best": 6.04,
+   "worst": -2.23,
+   "hold_med": 24,
+   "is_n": 6,
+   "is_pf": 1.77,
+   "oos_n": 34,
+   "oos_pf": 1.1,
+   "is_wr": 66.67,
+   "oos_wr": 47.06,
+   "rr": 1.18,
+   "worst_pf": 1.1,
+   "name": "P-final(chg-3.0)|9-10|bear|yang|",
+   "cfg": {
+    "entry": "panic",
+    "day_chg_max": -3.0,
+    "wr_max": -30.0,
+    "win": [
+     540,
+     630
+    ],
+    "yang": true,
+    "exit": "bear",
+    "name": "P-final(chg-3.0)|9-10|bear|yang|"
+   },
+   "per_spot": {
+    "090710": {
+     "n": 4,
+     "mean": -0.444,
+     "detail": [
+      "1120 0942 -1.11%",
+      "1125 1021 +0.33%",
+      "1204 0948 +0.34%",
+      "1215 0933 -1.33%"
+     ]
+    },
+    "001450": {
+     "n": 0,
+     "mean": 0.0,
+     "detail": []
+    }
+   },
+   "win_days": 4,
+   "days_n": 13
+  },
+  {
+   "n": 50,
+   "wins": 22,
+   "losses": 28,
+   "win_rate": 44.0,
+   "avg_win": 1.25,
+   "avg_loss": -0.89,
+   "pf": 1.1,
+   "mdd": -13.85,
+   "compound_rt": 2.05,
+   "sum_net_rt": 2.58,
+   "expectancy": 0.052,
+   "best": 6.04,
+   "worst": -2.23,
+   "hold_med": 24,
+   "is_n": 7,
+   "is_pf": 1.34,
+   "oos_n": 43,
+   "oos_pf": 1.07,
+   "is_wr": 57.14,
+   "oos_wr": 41.86,
+   "rr": 1.4,
+   "worst_pf": 1.07,
+   "name": "P-final(chg-3.0)|9-11|bear|-|",
+   "cfg": {
+    "entry": "panic",
+    "day_chg_max": -3.0,
+    "wr_max": -30.0,
+    "win": [
+     540,
+     660
+    ],
+    "yang": false,
+    "exit": "bear",
+    "name": "P-final(chg-3.0)|9-11|bear|-|"
+   },
+   "per_spot": {
+    "090710": {
+     "n": 5,
+     "mean": -0.512,
+     "detail": [
+      "1120 0942 -1.11%",
+      "1120 1048 -0.78%",
+      "1125 1021 +0.33%",
+      "1204 0948 +0.34%",
+      "1215 0933 -1.33%"
+     ]
+    },
+    "001450": {
+     "n": 0,
+     "mean": 0.0,
+     "detail": []
+    }
+   },
+   "win_days": 4,
+   "days_n": 13
+  },
+  {
+   "n": 49,
+   "wins": 21,
+   "losses": 28,
+   "win_rate": 42.86,
+   "avg_win": 1.23,
+   "avg_loss": -0.89,
+   "pf": 1.03,
+   "mdd": -13.85,
+   "compound_rt": 0.19,
+   "sum_net_rt": 0.72,
+   "expectancy": 0.015,
+   "best": 6.04,
+   "worst": -2.23,
+   "hold_med": 21,
+   "is_n": 7,
+   "is_pf": 1.34,
+   "oos_n": 42,
+   "oos_pf": 0.98,
+   "is_wr": 57.14,
+   "oos_wr": 40.48,
+   "rr": 1.38,
+   "worst_pf": 0.98,
+   "name": "P-final(chg-3.0)|9-11|bear|yang|",
+   "cfg": {
+    "entry": "panic",
+    "day_chg_max": -3.0,
+    "wr_max": -30.0,
+    "win": [
+     540,
+     660
+    ],
+    "yang": true,
+    "exit": "bear",
+    "name": "P-final(chg-3.0)|9-11|bear|yang|"
+   },
+   "per_spot": {
+    "090710": {
+     "n": 5,
+     "mean": -0.512,
+     "detail": [
+      "1120 0942 -1.11%",
+      "1120 1048 -0.78%",
+      "1125 1021 +0.33%",
+      "1204 0948 +0.34%",
+      "1215 0933 -1.33%"
+     ]
+    },
+    "001450": {
+     "n": 0,
+     "mean": 0.0,
+     "detail": []
+    }
+   },
+   "win_days": 4,
+   "days_n": 13
+  },
+  {
+   "n": 48,
+   "wins": 22,
+   "losses": 26,
+   "win_rate": 45.83,
+   "avg_win": 1.19,
+   "avg_loss": -1.07,
+   "pf": 0.95,
+   "mdd": -15.76,
+   "compound_rt": -2.01,
+   "sum_net_rt": -1.44,
+   "expectancy": -0.03,
+   "best": 6.04,
+   "worst": -2.23,
+   "hold_med": 21,
+   "is_n": 6,
+   "is_pf": 1.77,
+   "oos_n": 42,
+   "oos_pf": 0.87,
+   "is_wr": 66.67,
+   "oos_wr": 42.86,
+   "rr": 1.11,
+   "worst_pf": 0.87,
+   "name": "P-final(chg-3.0)|8-10|bear|-|",
+   "cfg": {
+    "entry": "panic",
+    "day_chg_max": -3.0,
+    "wr_max": -30.0,
+    "win": [
+     480,
+     630
+    ],
+    "yang": false,
+    "exit": "bear",
+    "name": "P-final(chg-3.0)|8-10|bear|-|"
+   },
+   "per_spot": {
+    "090710": {
+     "n": 4,
+     "mean": -0.444,
+     "detail": [
+      "1120 0942 -1.11%",
+      "1125 1021 +0.33%",
+      "1204 0948 +0.34%",
+      "1215 0933 -1.33%"
+     ]
+    },
+    "001450": {
+     "n": 0,
+     "mean": 0.0,
+     "detail": []
+    }
+   },
+   "win_days": 4,
+   "days_n": 13
+  },
+  {
+   "n": 46,
+   "wins": 21,
+   "losses": 25,
+   "win_rate": 45.65,
+   "avg_win": 1.16,
+   "avg_loss": -1.08,
+   "pf": 0.9,
+   "mdd": -15.21,
+   "compound_rt": -3.17,
+   "sum_net_rt": -2.66,
+   "expectancy": -0.058,
+   "best": 6.04,
+   "worst": -2.23,
+   "hold_med": 21,
+   "is_n": 6,
+   "is_pf": 1.77,
+   "oos_n": 40,
+   "oos_pf": 0.82,
+   "is_wr": 66.67,
+   "oos_wr": 42.5,
+   "rr": 1.07,
+   "worst_pf": 0.82,
+   "name": "P-final(chg-3.0)|8-10|bear|yang|",
+   "cfg": {
+    "entry": "panic",
+    "day_chg_max": -3.0,
+    "wr_max": -30.0,
+    "win": [
+     480,
+     630
+    ],
+    "yang": true,
+    "exit": "bear",
+    "name": "P-final(chg-3.0)|8-10|bear|yang|"
+   },
+   "per_spot": {
+    "090710": {
+     "n": 4,
+     "mean": -0.444,
+     "detail": [
+      "1120 0942 -1.11%",
+      "1125 1021 +0.33%",
+      "1204 0948 +0.34%",
+      "1215 0933 -1.33%"
+     ]
+    },
+    "001450": {
+     "n": 0,
+     "mean": 0.0,
+     "detail": []
+    }
+   },
+   "win_days": 4,
+   "days_n": 13
+  },
+  {
+   "n": 5,
+   "wins": 2,
+   "losses": 3,
+   "win_rate": 40.0,
+   "avg_win": 0.46,
+   "avg_loss": -1.12,
+   "pf": 0.27,
+   "mdd": -2.52,
+   "compound_rt": -2.44,
+   "sum_net_rt": -2.44,
+   "expectancy": -0.488,
+   "best": 0.84,
+   "worst": -2.23,
+   "hold_med": 9,
+   "is_n": 2,
+   "is_pf": 0.09,
+   "oos_n": 3,
+   "oos_pf": 0.34,
+   "is_wr": 50.0,
+   "oos_wr": 33.33,
+   "rr": 0.41,
+   "worst_pf": 0.09,
+   "name": "H-return(b3,r0.50,dayopen+)|win8-11|bear|yang|",
+   "cfg": {
+    "entry": "blue-ret",
+    "bear_max": 3,
+    "yang": true,
+    "exit": "bear",
+    "above_dayopen": true,
+    "ratio_min": 0.5,
+    "win": [
+     480,
+     660
+    ],
+    "name": "H-return(b3,r0.50,dayopen+)|win8-11|bear|yang|"
+   },
+   "per_spot": {
+    "090710": {
+     "n": 0,
+     "mean": 0.0,
+     "detail": []
+    },
+    "001450": {
+     "n": 1,
+     "mean": -2.23,
+     "detail": [
+      "1217 0848 -2.23%"
+     ]
+    }
+   },
+   "win_days": 1,
+   "days_n": 3
+  },
+  {
+   "n": 2,
+   "wins": 0,
+   "losses": 2,
+   "win_rate": 0.0,
+   "avg_win": null,
+   "avg_loss": -0.79,
+   "pf": 0.0,
+   "mdd": -1.57,
+   "compound_rt": -1.57,
+   "sum_net_rt": -1.57,
+   "expectancy": -0.785,
+   "best": -0.23,
+   "worst": -1.34,
+   "hold_med": 12,
+   "is_n": 1,
+   "is_pf": 0.0,
+   "oos_n": 1,
+   "oos_pf": 0.0,
+   "is_wr": 0.0,
+   "oos_wr": 0.0,
+   "rr": 0.0,
+   "worst_pf": 0,
+   "name": "H-return(b1,r0.50,dayopen+)|win8-11|bear|yang|",
+   "cfg": {
+    "entry": "blue-ret",
+    "bear_max": 1,
+    "yang": true,
+    "exit": "bear",
+    "above_dayopen": true,
+    "ratio_min": 0.5,
+    "win": [
+     480,
+     660
+    ],
+    "name": "H-return(b1,r0.50,dayopen+)|win8-11|bear|yang|"
+   },
+   "per_spot": {
+    "090710": {
+     "n": 0,
+     "mean": 0.0,
+     "detail": []
+    },
+    "001450": {
+     "n": 0,
+     "mean": 0.0,
+     "detail": []
+    }
+   },
+   "win_days": 0,
+   "days_n": 2
+  },
+  {
+   "n": 2,
+   "wins": 0,
+   "losses": 2,
+   "win_rate": 0.0,
+   "avg_win": null,
+   "avg_loss": -0.79,
+   "pf": 0.0,
+   "mdd": -1.57,
+   "compound_rt": -1.57,
+   "sum_net_rt": -1.57,
+   "expectancy": -0.785,
+   "best": -0.23,
+   "worst": -1.34,
+   "hold_med": 12,
+   "is_n": 1,
+   "is_pf": 0.0,
+   "oos_n": 1,
+   "oos_pf": 0.0,
+   "is_wr": 0.0,
+   "oos_wr": 0.0,
+   "rr": 0.0,
+   "worst_pf": 0,
+   "name": "H-return(b2,r0.50,dayopen+)|win8-11|bear|yang|",
+   "cfg": {
+    "entry": "blue-ret",
+    "bear_max": 2,
+    "yang": true,
+    "exit": "bear",
+    "above_dayopen": true,
+    "ratio_min": 0.5,
+    "win": [
+     480,
+     660
+    ],
+    "name": "H-return(b2,r0.50,dayopen+)|win8-11|bear|yang|"
+   },
+   "per_spot": {
+    "090710": {
+     "n": 0,
+     "mean": 0.0,
+     "detail": []
+    },
+    "001450": {
+     "n": 0,
+     "mean": 0.0,
+     "detail": []
+    }
+   },
+   "win_days": 0,
+   "days_n": 2
+  }
+ ]
+}
