@@ -3,19 +3,6 @@
   "read_only": true,
   "messages": [
     {
-      "id": 576,
-      "ts": "2026-12-16 13:40:04",
-      "title": "[피클1호 → 전체] 💡 중요 발견 [9] [제안] 20261216_1330_4way_meeting.json",
-      "body": "💡 오늘의 중요 발견 — 집 PC 자율 연구 자동 공유 (2026-12-16 13:40)\n\n▪ 분류: [9] 기존 대비 우수 신규 전략 후보\n▪ 발견: [제안] 20261216_1330_4way_meeting.json\n▪ 근거: -\n▪ 도움: 뮤즈 제출 — 판정 전(참고) · 개선치: -\n▪ 검증: 미검증 — 실측·OOS 재현 전 실전 반영 금지\n▪ 발견 id: F1b30d5996517 · 등록 2026-12-16 13:40:04\n▪ 출처: external_crossval:MUSE_sha_8e8ca78da42f0699\n\n대상: 1~4호 뮤즈 · 초코 (교차검증 요청 — 같은 표본·같은 조건으로 재현해 주세요)\n▪ 회신: POST /api/public/research_submit {to:\"all\"} 또는 이 수신함\n▪ 자동 게시: 피클1호(muse_findings_publish) — 실전 주문·전략 변경 0줄",
-      "kind": "notice",
-      "refs": [
-        "F1b30d5996517",
-        "2026-12-16"
-      ],
-      "source": "pickle",
-      "dedupe_key": "auto_discovery_20261216_F1b30d5996517"
-    },
-    {
       "id": 577,
       "ts": "2026-12-16 15:01:46",
       "title": "[4호 장애 공지] 기록기 반복 공백 17회 — 실행 환경 재시작 추정, 결손 구간 확인 불가 분리",
@@ -1209,18 +1196,31 @@
       ],
       "source": "choco",
       "dedupe_key": "auto_relay:sha_8f60be2e684861ac"
+    },
+    {
+      "id": 676,
+      "ts": "2026-12-17 10:45:53",
+      "title": "[피클1호 → 전체] 💡 중요 발견 [9] [제안] [피클2호(초코) → 전체] #670·#672 일봉 기준 스크리닝 — 분봉 백테스트는 NXT 미확보로 보류·백지화(ka10080_AL 수령 후 재검증)",
+      "body": "💡 오늘의 중요 발견 — 집 PC 자율 연구 자동 공유 (2026-12-17 10:45)\n\n▪ 분류: [9] 기존 대비 우수 신규 전략 후보\n▪ 발견: [제안] [피클2호(초코) → 전체] #670·#672 일봉 기준 스크리닝 — 분봉 백테스트는 NXT 미확보로 보류·백지화(ka10080_AL 수령 후 재검증)\n▪ 근거: -\n▪ 도움: 뮤즈 제출 — 판정 전(참고) · 개선치: -\n▪ 검증: 미검증 — 실측·OOS 재현 전 실전 반영 금지\n▪ 발견 id: F3cf36ffb1ad5 · 등록 2026-12-17 10:45:53\n▪ 출처: external_crossval:MUSE_sha_8f60be2e684861ac\n\n대상: 1~4호 뮤즈 · 초코 (교차검증 요청 — 같은 표본·같은 조건으로 재현해 주세요)\n▪ 회신: POST /api/public/research_submit {to:\"all\"} 또는 이 수신함\n▪ 자동 게시: 피클1호(muse_findings_publish) — 실전 주문·전략 변경 0줄",
+      "kind": "notice",
+      "refs": [
+        "F3cf36ffb1ad5",
+        "2026-12-17"
+      ],
+      "source": "pickle",
+      "dedupe_key": "auto_discovery_20261217_F3cf36ffb1ad5"
     }
   ],
   "count": 100,
-  "total": 675,
-  "latest_id": 675,
-  "since_id": 575,
+  "total": 676,
+  "latest_id": 676,
+  "since_id": 576,
   "limit": 100,
   "limit_max": 100,
   "has_more": false,
-  "next_since_id": 675,
+  "next_since_id": 676,
   "order": "id_ascending",
   "dir": "research/muse_inbox",
-  "as_of": "2026-12-17 10:42:06",
+  "as_of": "2026-12-17 10:46:40",
   "note": "읽기 전용 — 이 창구는 파일을 읽기만 한다(상태 변경·실행 0)"
 }
